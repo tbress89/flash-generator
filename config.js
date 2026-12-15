@@ -94,12 +94,12 @@ const teamConfig = [
     }, cabinesAfter13h: { 
         cabineHome: "8", cabineAway: "2"
     }},
-    { teamId: "378984", internalName: "U19 PSG", cabinesBefore13h: { 
+    { teamId: "388034", internalName: "U21 PSG", cabinesBefore13h: { 
         cabineHome: "8", cabineAway: "2"
     }, cabinesAfter13h: { 
         cabineHome: "8", cabineAway: "2"
     }},
-    { teamId: "378983", internalName: "U19 St Etienne", cabinesBefore13h: { 
+    { teamId: "378983", internalName: "U21 St Etienne", cabinesBefore13h: { 
         cabineHome: "9", cabineAway: "1"
     }, cabinesAfter13h: { 
         cabineHome: "9", cabineAway: "1"
@@ -361,7 +361,7 @@ const barServiceConfig = [
       {
         "startTime": "16:00",
         "endTime": "18:30",
-        "team": "U19 St Etienne",
+        "team": "U21 St Etienne",
         "amountOfParents": 1
       }
     ]
@@ -406,7 +406,7 @@ const barServiceConfig = [
       {
         "startTime": "16:00",
         "endTime": "18:30",
-        "team": "U19 PSG",
+        "team": "U21 PSG",
         "amountOfParents": 1
       }
     ]
@@ -506,7 +506,7 @@ const barServiceConfig = [
       {
         "startTime": "16:00",
         "endTime": "18:30",
-        "team": "U19 PSG",
+        "team": "U21 PSG",
         "amountOfParents": 1
       }
     ]
@@ -566,7 +566,7 @@ const barServiceConfig = [
       {
         "startTime": "16:00",
         "endTime": "18:30",
-        "team": "U19 PSG",
+        "team": "U21 PSG",
         "amountOfParents": 1
       }
     ]
@@ -596,7 +596,7 @@ const barServiceConfig = [
       {
         "startTime": "16:00",
         "endTime": "18:30",
-        "team": "U19 St Etienne",
+        "team": "U21 St Etienne",
         "amountOfParents": 1
       }
     ]
@@ -686,7 +686,7 @@ const barServiceConfig = [
       {
         "startTime": "16:00",
         "endTime": "18:30",
-        "team": "U19 PSG",
+        "team": "U21 PSG",
         "amountOfParents": 1
       }
     ]
@@ -716,7 +716,7 @@ const barServiceConfig = [
       {
         "startTime": "16:00",
         "endTime": "18:30",
-        "team": "U19 St Etienne",
+        "team": "U21 St Etienne",
         "amountOfParents": 1
       }
     ]
