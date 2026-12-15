@@ -99,7 +99,7 @@ const teamConfig = [
     }, cabinesAfter13h: { 
         cabineHome: "8", cabineAway: "2"
     }},
-    { teamId: "378983", internalName: "U21 St Etienne", cabinesBefore13h: { 
+    { teamId: "388035", internalName: "U21 St Etienne", cabinesBefore13h: { 
         cabineHome: "9", cabineAway: "1"
     }, cabinesAfter13h: { 
         cabineHome: "9", cabineAway: "1"
