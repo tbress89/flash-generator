@@ -22,7 +22,7 @@ const teamConfig = [
     }, cabinesAfter13h: { 
         cabineHome: "11", cabineAway: "6"
     }},
-    { teamId: "380706", internalName: "MU13 Ajax Girls", cabinesBefore13h: { 
+    { teamId: "380703", internalName: "MU16 Ajax Girls", cabinesBefore13h: { 
         cabineHome: "-", cabineAway: "-"
     }, cabinesAfter13h: { 
         cabineHome: "-", cabineAway: "-"
@@ -728,7 +728,7 @@ const barServiceConfig = [
       {
         "startTime": "08:30",
         "endTime": "11:00",
-        "team": "MU13 Ajax Girls",
+        "team": "MU16 Ajax Girls",
         "amountOfParents": 3
       },
       {
@@ -807,7 +807,7 @@ const CABINE_USAGE_DURATION_MINUTES = 120;
 
 // U6, U7, U8 and U9 teams play shorter matches, so their cabine usage is shorter too.
 const CABINE_USAGE_DURATION_MINUTES_YOUNGEST = 75;
-const YOUNGEST_TEAM_AGE_PREFIXES = ["U6", "U7", "U8", "U9", "U10", "U11", "MU13"];
+const YOUNGEST_TEAM_AGE_PREFIXES = ["U6", "U7", "U8", "U9", "U10", "U11", "MU16"];
 
 // Returns the cabine usage duration (in minutes) for a given team's internal name,
 // using the shorter duration for U6/U7/U8/U9 teams and the default for everyone else.
