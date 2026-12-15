@@ -129,7 +129,7 @@ const teamConfig = [
     }, cabinesAfter13h: { 
         cabineHome: "8", cabineAway: "2"
     }},
-    { teamId: "379377", internalName: "U15 Getafe", cabinesBefore13h: { 
+    { teamId: "387810", internalName: "U14 Getafe", cabinesBefore13h: { 
         cabineHome: "8", cabineAway: "2"
     }, cabinesAfter13h: { 
         cabineHome: "8", cabineAway: "2"
@@ -311,7 +311,7 @@ const barServiceConfig = [
       {
         "startTime": "13:30",
         "endTime": "16:00",
-        "team": "U15 Getafe",
+        "team": "U14 Getafe",
         "amountOfParents": 3
       },
       {
@@ -446,7 +446,7 @@ const barServiceConfig = [
       {
         "startTime": "16:00",
         "endTime": "18:30",
-        "team": "U15 Getafe",
+        "team": "U14 Getafe",
         "amountOfParents": 1
       }
     ]
@@ -620,7 +620,7 @@ const barServiceConfig = [
       {
         "startTime": "13:30",
         "endTime": "16:00",
-        "team": "U15 Getafe",
+        "team": "U14 Getafe",
         "amountOfParents": 3
       },
       {
