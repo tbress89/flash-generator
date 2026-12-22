@@ -780,6 +780,412 @@ const barServiceConfig = [
         "amountOfParents": 1
       }
     ]
+  },
+    {
+    "date": "09/01/2027",
+    "teamShifts": [
+      {
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "team": "U7 PSV",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "11:00",
+        "endTime": "13:30",
+        "team": "MU16 Ajax Girls",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "13:30",
+        "endTime": "16:00",
+        "team": "U17 AS Fiorentina",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "16:00",
+        "endTime": "18:30",
+        "team": "U21 PSG",
+        "amountOfParents": 3
+      }
+    ]
+  },
+  {
+    "date": "16/01/2027",
+    "teamShifts": [
+      {
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "team": "U6 Brondby",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "11:00",
+        "endTime": "13:30",
+        "team": "U12 Napoli",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "13:30",
+        "endTime": "16:00",
+        "team": "U14 Getafe",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "16:00",
+        "endTime": "18:30",
+        "team": "U21 St Etienne",
+        "amountOfParents": 3
+      }
+    ]
+  },
+  {
+    "date": "23/01/2027",
+    "teamShifts": [
+      {
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "team": "U11 Celtic",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "11:00",
+        "endTime": "13:30",
+        "team": "MU20 Barcelona Girls",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "13:30",
+        "endTime": "16:00",
+        "team": "U13 Man United",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "16:00",
+        "endTime": "18:30",
+        "team": "U15 Celta Paars",
+        "amountOfParents": 3
+      }
+    ]
+  },
+  {
+    "date": "30/01/2027",
+    "teamShifts": [
+      {
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "team": "U10 Arsenal",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "11:00",
+        "endTime": "13:30",
+        "team": "U12 Napoli",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "13:30",
+        "endTime": "16:00",
+        "team": "U13 Man City",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "16:00",
+        "endTime": "18:30",
+        "team": "U16 Benfica",
+        "amountOfParents": 3
+      }
+    ]
+  },
+  {
+    "date": "13/02/2027",
+    "teamShifts": [
+      {
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "team": "U11 Rangers",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "11:00",
+        "endTime": "13:30",
+        "team": "U14 Madrid",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "13:30",
+        "endTime": "16:00",
+        "team": "U15 Celta Wit",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "16:00",
+        "endTime": "18:30",
+        "team": "U16 Benfica",
+        "amountOfParents": 3
+      }
+    ]
+  },
+  {
+    "date": "20/02/2027",
+    "teamShifts": [
+      {
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "team": "U10 Liverpool",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "11:00",
+        "endTime": "13:30",
+        "team": "U10 Chelsea",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "13:30",
+        "endTime": "16:00",
+        "team": "U17 Lazio Roma",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "16:00",
+        "endTime": "18:30",
+        "team": "U21 PSG",
+        "amountOfParents": 3
+      }
+    ]
+  },
+  {
+    "date": "27/02/2027",
+    "teamShifts": [
+      {
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "team": "U9 Bayer Leverkusen",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "11:00",
+        "endTime": "13:30",
+        "team": "MU16 Ajax Girls",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "13:30",
+        "endTime": "16:00",
+        "team": "U17 AS Fiorentina",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "16:00",
+        "endTime": "18:30",
+        "team": "U21 St Etienne",
+        "amountOfParents": 3
+      }
+    ]
+  },
+  {
+    "date": "06/03/2027",
+    "teamShifts": [
+      {
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "team": "U9 Bayern München",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "11:00",
+        "endTime": "13:30",
+        "team": "U14 Madrid",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "13:30",
+        "endTime": "16:00",
+        "team": "U14 Getafe",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "16:00",
+        "endTime": "18:30",
+        "team": "U21 St Etienne",
+        "amountOfParents": 3
+      }
+    ]
+  },
+  {
+    "date": "13/03/2027",
+    "teamShifts": [
+      {
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "team": "U8 Porto",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "11:00",
+        "endTime": "13:30",
+        "team": "MU20 Barcelona Girls",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "13:30",
+        "endTime": "16:00",
+        "team": "U15 Celta Wit",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "16:00",
+        "endTime": "18:30",
+        "team": "U15 Celta Paars",
+        "amountOfParents": 3
+      }
+    ]
+  },
+  {
+    "date": "20/03/2027",
+    "teamShifts": [
+      {
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "team": "U9 Eintr. Frankfurt",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "11:00",
+        "endTime": "13:30",
+        "team": "MU16 Ajax Girls",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "13:30",
+        "endTime": "16:00",
+        "team": "U13 Man City",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "16:00",
+        "endTime": "18:30",
+        "team": "U16 Benfica",
+        "amountOfParents": 3
+      }
+    ]
+  },
+  {
+    "date": "03/04/2027",
+    "teamShifts": [
+      {
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "team": "U8 Sporting",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "11:00",
+        "endTime": "13:30",
+        "team": "MU20 Barcelona Girls",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "13:30",
+        "endTime": "16:00",
+        "team": "U17 AS Fiorentina",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "16:00",
+        "endTime": "18:30",
+        "team": "U21 PSG",
+        "amountOfParents": 3
+      }
+    ]
+  },
+  {
+    "date": "10/04/2027",
+    "teamShifts": [
+      {
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "team": "U8 Braga",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "11:00",
+        "endTime": "13:30",
+        "team": "U10 Chelsea",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "13:30",
+        "endTime": "16:00",
+        "team": "U17 Lazio Roma",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "16:00",
+        "endTime": "18:30",
+        "team": "U21 St Etienne",
+        "amountOfParents": 3
+      }
+    ]
+  },
+  {
+    "date": "17/04/2027",
+    "teamShifts": [
+      {
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "team": "U6 FC Kopenhagen",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "11:00",
+        "endTime": "13:30",
+        "team": "U14 Madrid",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "13:30",
+        "endTime": "16:00",
+        "team": "U13 Man United",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "16:00",
+        "endTime": "18:30",
+        "team": "U16 Benfica",
+        "amountOfParents": 3
+      }
+    ]
+  },
+  {
+    "date": "24/04/2027",
+    "teamShifts": [
+      {
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "team": "U7 Feyenoord",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "11:00",
+        "endTime": "13:30",
+        "team": "U12 Inter Milaan",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "13:30",
+        "endTime": "16:00",
+        "team": "U15 Celta Wit",
+        "amountOfParents": 3
+      },
+      {
+        "startTime": "16:00",
+        "endTime": "18:30",
+        "team": "U15 Celta Paars",
+        "amountOfParents": 3
+      }
+    ]
   }
 ];
 
