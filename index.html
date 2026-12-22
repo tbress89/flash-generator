@@ -656,43 +656,6 @@
                         }
                     }
 
-                    // Add a "Cabines kuisen" row underneath the Toogdienst row, listing which team
-                    // cleans which cabine(s) at what time on this date.
-                    const cabineCleaningForDate = cabineCleaningConfig.filter(entry => entry.date === dateKeyFormatted);
-
-                    if (cabineCleaningForDate.length > 0) {
-                        const cleaningContainerRow = document.createElement('tr');
-                        cleaningContainerRow.className = 'bar-shift-container-row';
-
-                        const cleaningContainerCell = document.createElement('td');
-                        cleaningContainerCell.className = 'bar-shift-container-cell';
-                        cleaningContainerCell.colSpan = 6;
-
-                        const cleaningSplitDiv = document.createElement('div');
-                        cleaningSplitDiv.className = 'bar-shift-split';
-
-                        const cleaningColumn = document.createElement('div');
-                        cleaningColumn.className = 'bar-shift-column';
-
-                        const cleaningRows = cabineCleaningForDate.map(entry => `
-                            <tr>
-                                <td>${entry.time}</td>
-                                <td>${entry.cabine || '-'}</td>
-                                <td>${entry.team || '-'}</td>
-                            </tr>
-                        `).join('');
-
-                        cleaningColumn.innerHTML = `
-                            <div class="bar-shift-column-header">Cabines kuisen</div>
-                            <table class="bar-shift-inner-table"><tbody>${cleaningRows}</tbody></table>
-                        `;
-
-                        cleaningSplitDiv.appendChild(cleaningColumn);
-                        cleaningContainerCell.appendChild(cleaningSplitDiv);
-                        cleaningContainerRow.appendChild(cleaningContainerCell);
-                        tbody.appendChild(cleaningContainerRow);
-                    }
-
                     listContainer.appendChild(table);
                 });
 

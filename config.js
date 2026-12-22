@@ -784,15 +784,6 @@ const barServiceConfig = [
 ];
 
 
-const cabineCleaningConfig = [];
-// const cabineCleaningConfig = [
-//     { date: "05/09/2026", time: "09:00", cabine: "11+8+2+6", team: "U9 Porto" },
-//     { date: "05/09/2026", time: "09:30", cabine: "10+5", team: "U15 Celta Paars" },
-//     { date: "05/09/2026", time: "09:30", cabine: "7+4+9+1", team: "U11 Rangers" },
-//     { date: "05/09/2026", time: "10:15", cabine: "11+6", team: "U7 PSV" },
-//     { date: "05/09/2026", time: "12:30", cabine: "7+4+9+1", team: "U15 Getafe" },
-// ];
-
 // Maps RBFA pitch codes to our internal field names
 const pitchCodeToFieldName = {
     1: 'A-KGV',
