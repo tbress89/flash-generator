@@ -822,7 +822,7 @@ const barServiceConfig = [
       {
         "startTime": "11:00",
         "endTime": "13:30",
-        "team": "U12 Napoli",
+        "team": "U14 Madrid",
         "amountOfParents": 3
       },
       {
@@ -996,7 +996,7 @@ const barServiceConfig = [
       {
         "startTime": "11:00",
         "endTime": "13:30",
-        "team": "U14 Madrid",
+        "team": "U12 Napoli",
         "amountOfParents": 3
       },
       {
